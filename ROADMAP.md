@@ -107,6 +107,7 @@ Abordagem com a stack mais moderna disponível, **sem novas dependências** (Tai
 ### Fase 5 — itens adicionais (solicitados em 2026-12-28)
 
 - ✅ **Decoração temporária de Natal e Ano Novo** — peça no canto do menu, no logo, selo no canto inferior e cena no rodapé, em `components/festas` e `public/images/{natal,ano-novo}`. Entra e sai sozinha pelas datas de `decoracoes` em `lib/constants.ts`: Natal de 28 a 30/12/2026 e Ano Novo de 31/12/2026 a 04/01/2027, no horário de Brasília. A iniciativa Compartilhando Recursos fica sem decoração. **Depois de 04/01/2027**, remover o componente, as imagens e as datas
+- ⬜ Ano do rodapé: a página é estática e guarda o ano da última publicação. A partir de 01/01/2027, até a próxima publicação, o navegador corrige o ano e registra o erro de hidratação do React (#418) no console. Fica em `components/layout/footer.tsx`
 
 ---
 

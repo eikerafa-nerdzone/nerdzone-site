@@ -104,6 +104,10 @@ Abordagem com a stack mais moderna disponível, **sem novas dependências** (Tai
 - ✅ **Novo produto ZoneGo** — app mobile complementar ao ZoneManager para o cliente final; nova rota `app/produtos/zonego/`, card na grid de produtos (accent `lime`), logo oficial incorporado (`public/brand/logo-zonego.png`)
 - ✅ Grid de produtos da home migrada de 2 para 3 colunas (`sm:grid-cols-2 lg:grid-cols-3`) para acomodar o ZoneGo
 
+### Fase 5 — itens adicionais (solicitados em 2026-12-28)
+
+- ✅ **Decoração temporária de Natal e Ano Novo** — peça no canto do menu, no logo, selo no canto inferior e cena no rodapé, em `components/festas` e `public/images/{natal,ano-novo}`. Entra e sai sozinha pelas datas de `decoracoes` em `lib/constants.ts`: Natal de 28 a 30/12/2026 e Ano Novo de 31/12/2026 a 04/01/2027, no horário de Brasília. A iniciativa Compartilhando Recursos fica sem decoração. **Depois de 04/01/2027**, remover o componente, as imagens e as datas
+
 ---
 
 ## Decisões (resolvidas)

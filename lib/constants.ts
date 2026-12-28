@@ -18,6 +18,7 @@ export const siteConfig = {
  */
 export const decoracoes = [
   { tema: "natal", inicio: "2026-12-28T00:00:00-03:00", fim: "2026-12-31T00:00:00-03:00" },
+  { tema: "ano-novo", inicio: "2026-12-31T00:00:00-03:00", fim: "2027-01-05T00:00:00-03:00" },
 ]
 
 export const navLinks = [

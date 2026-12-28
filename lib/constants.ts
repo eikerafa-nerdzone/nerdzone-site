@@ -12,6 +12,14 @@ export const siteConfig = {
   youtube: "https://www.youtube.com/@NerdzoneIA",
 }
 
+/**
+ * Decorações temporárias, no horário de Brasília: cada tema entra em `inicio` e sai sozinho em `fim`.
+ * Depois de 04/01/2027, remover com `components/festas` e as pastas dos temas em `public/images`.
+ */
+export const decoracoes = [
+  { tema: "natal", inicio: "2026-12-28T00:00:00-03:00", fim: "2026-12-31T00:00:00-03:00" },
+]
+
 export const navLinks = [
   { label: "Início", href: "#hero" },
   { label: "Quem Somos", href: "#quem-somos" },

@@ -6,6 +6,7 @@ import { zodResolver } from "@hookform/resolvers/zod"
 import { motion, useInView } from "framer-motion"
 import { Send, CheckCircle, AlertCircle, Loader2 } from "lucide-react"
 import Link from "next/link"
+import { DecoracaoFimDeAno } from "@/components/festas/decoracao-fim-de-ano"
 import { LogotipoNerdZone } from "@/components/layout/logotipo-nerdzone"
 import { siteConfig, navLinks } from "@/lib/constants"
 import { iniciativa, rotaIniciativa } from "@/lib/compartilhando-recursos"
@@ -170,9 +171,10 @@ export function Footer() {
       <div className="section-divider" aria-hidden="true" />
 
       <div
-        className="py-20"
+        className="relative py-20"
         style={{ background: "linear-gradient(180deg, transparent, rgba(101,42,251,0.05))" }}
       >
+        <DecoracaoFimDeAno peca="rodape" />
         <div className="container-brand">
           <div className="grid lg:grid-cols-2 gap-16">
             {/* Left: info */}

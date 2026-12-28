@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import localFont from "next/font/local"
 import "./globals.css"
+import { DecoracaoFimDeAno } from "@/components/festas/decoracao-fim-de-ano"
 import { Navbar } from "@/components/layout/navbar"
 import { WhatsAppButton } from "@/components/layout/whatsapp-button"
 import { siteConfig } from "@/lib/constants"
@@ -82,6 +83,7 @@ export default function RootLayout({
         <Navbar />
         <main className="flex-1">{children}</main>
         <WhatsAppButton />
+        <DecoracaoFimDeAno peca="selo" />
       </body>
     </html>
   )

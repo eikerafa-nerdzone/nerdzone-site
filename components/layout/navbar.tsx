@@ -5,6 +5,7 @@ import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { motion, AnimatePresence } from "framer-motion"
 import { Menu, X } from "lucide-react"
+import { DecoracaoFimDeAno } from "@/components/festas/decoracao-fim-de-ano"
 import { LogotipoNerdZone } from "@/components/layout/logotipo-nerdzone"
 import { navLinks, siteConfig } from "@/lib/constants"
 
@@ -43,15 +44,17 @@ export function Navbar() {
             : "bg-transparent"
         }`}
       >
+        <DecoracaoFimDeAno peca="canto" />
         <div className="container-brand">
           <div className="flex items-center justify-between h-20">
             {/* Logo */}
             <Link
               href="/"
-              className="flex items-center"
+              className="relative flex items-center"
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
             >
               <LogotipoNerdZone uso="menu" />
+              <DecoracaoFimDeAno peca="logo" />
             </Link>
 
             {/* Desktop links */}

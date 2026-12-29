@@ -108,7 +108,7 @@ Abordagem com a stack mais moderna disponível, **sem novas dependências** (Tai
 
 - ✅ **Decoração temporária de Natal e Ano Novo** — peça no canto do menu, no logo, selo no canto inferior e cena no rodapé, em `components/festas` e `public/images/{natal,ano-novo}`. Entra e sai sozinha pelas datas de `decoracoes` em `lib/constants.ts`: Natal de 28 a 30/12/2026 e Ano Novo de 31/12/2026 a 04/01/2027, no horário de Brasília. A iniciativa Compartilhando Recursos fica sem decoração. **Depois de 04/01/2027**, remover o componente, as imagens e as datas
 - ⬜ Ano do rodapé: a página é estática e guarda o ano da última publicação. A partir de 01/01/2027, até a próxima publicação, o navegador corrige o ano e registra o erro de hidratação do React (#418) no console. Fica em `components/layout/footer.tsx`
-- ⬜ Título do início em celular pequeno: em 375×553 (iPhone SE com as barras do Safari) e em 320×640, o título passa por trás do logo do menu
+- ✅ **Título do início atrás do menu em tela baixa** — celular pequeno, celular deitado e notebook com zoom. A seção reserva a altura do menu em cima e embaixo (`py-20` em `components/sections/hero.tsx`), o que também tira a seta de rolagem de cima do botão "Fale conosco", e o fundo animado acompanha a altura da seção
 - ⬜ Contraste dos textos de exemplo do formulário de contato: 2,7, abaixo dos 4,5 recomendados
 
 ---

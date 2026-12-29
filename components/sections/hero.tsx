@@ -21,8 +21,8 @@ function MatrixRain() {
     let drops: number[] = []
 
     const resize = () => {
-      canvas.width = window.innerWidth
-      canvas.height = window.innerHeight
+      canvas.width = canvas.clientWidth
+      canvas.height = canvas.clientHeight
       columns = Math.floor(canvas.width / fontSize)
       drops = Array(columns).fill(1)
     }
@@ -121,7 +121,7 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-dvh flex items-center justify-center overflow-hidden"
+      className="relative min-h-dvh py-20 flex items-center justify-center overflow-hidden"
       style={{
         background: "linear-gradient(135deg, #19242f 0%, #1a1040 50%, #19242f 100%)",
       }}

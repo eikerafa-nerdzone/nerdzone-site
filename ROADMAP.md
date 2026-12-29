@@ -110,6 +110,13 @@ Abordagem com a stack mais moderna disponível, **sem novas dependências** (Tai
 - ⬜ Ano do rodapé: a página é estática e guarda o ano da última publicação. A partir de 01/01/2027, até a próxima publicação, o navegador corrige o ano e registra o erro de hidratação do React (#418) no console. Fica em `components/layout/footer.tsx`
 - ✅ **Título do início atrás do menu em tela baixa** — celular pequeno, celular deitado e notebook com zoom. A seção reserva a altura do menu em cima e embaixo (`py-20` em `components/sections/hero.tsx`), o que também tira a seta de rolagem de cima do botão "Fale conosco", e o fundo animado acompanha a altura da seção
 - ⬜ Contraste dos textos de exemplo do formulário de contato: 2,7, abaixo dos 4,5 recomendados
+- ⬜ Botões "Acessar o ZoneManager" e "Acessar o sistema": em produção o endereço está como `#` (`NEXT_PUBLIC_ERP_LOGIN_URL`), então o clique só abre a mesma página em outra aba. Depende do endereço definitivo do sistema
+- ⬜ Menu do topo em duas linhas no tablet em pé e no celular deitado (768 a 844 px): "Quem Somos", "Nossa Missão" e "Fale Conosco" quebram
+- ⬜ Botão flutuante do WhatsApp cobre a palavra "código" no fim do rodapé em 1280×720, 1024×768 e 768×1024
+- ⬜ Página inicial só aparece depois que o JavaScript carrega (até 7 s a mais em 3G) e fica vazia se ele falhar
+- ⬜ "Menos movimento" do sistema: o efeito do título e o pulso do botão do WhatsApp continuam ativos, e o fundo do início não se ajusta ao girar a tela
+- ⬜ Alto contraste claro do Windows: o nome no logo e o ícone do WhatsApp somem
+- ⬜ Leitor de tela: a primeira palavra do título do início chega três vezes, por causa do `content` do efeito em `app/globals.css`
 
 ---
 
